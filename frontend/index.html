@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Fraud Detection – FraudShield</title>
+    <title>Fraud Detection â€“ FraudShield</title>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -249,10 +249,10 @@
 
 <nav>
     <a class="nav-logo" href="/dashboard">
-        <div class="logo-icon">🛡️</div>
+        <div class="logo-icon">ðŸ›¡ï¸</div>
         <span>FraudShield</span>
     </a>
-    <a class="nav-logout" href="/login">Log out</a>
+    <a class="nav-logout" href="/logout">Log out</a>
 </nav>
 
 <div class="main">
@@ -277,7 +277,7 @@
         </div>
 
         <div class="glass-card">
-            <p class="section-label">PCA Features (V1 – V28)</p>
+            <p class="section-label">PCA Features (V1 â€“ V28)</p>
             <div class="vgrid">
                 <div class="field"><label>V1</label><input type="number" step="any" placeholder="V1" id="V1"></div>
                 <div class="field"><label>V2</label><input type="number" step="any" placeholder="V2" id="V2"></div>
@@ -310,7 +310,7 @@
             </div>
         </div>
 
-        <button type="submit" class="submit-btn">🔍 Check for Fraud</button>
+        <button type="submit" class="submit-btn">ðŸ” Check for Fraud</button>
     </form>
 
     <div id="result"></div>
@@ -323,7 +323,7 @@
         const resultDiv = document.getElementById("result");
         resultDiv.style.display = "block";
         resultDiv.className = "";
-        resultDiv.innerHTML = "⏳ Checking...";
+        resultDiv.innerHTML = "â³ Checking...";
 
         let data = {
             Time: parseFloat(document.getElementById("Time").value) || 0,
@@ -345,15 +345,15 @@
 
             if (result.Fraud === 1) {
                 resultDiv.className = "fraud";
-                resultDiv.innerHTML = `🚨 FRAUD DETECTED <br> Probability: ${(result.Probability * 100).toFixed(2)}%`;
+                resultDiv.innerHTML = `ðŸš¨ FRAUD DETECTED <br> Probability: ${(result.Probability * 100).toFixed(2)}%`;
             } else {
                 resultDiv.className = "safe";
-                resultDiv.innerHTML = `✅ Legit Transaction <br> Probability: ${(result.Probability * 100).toFixed(2)}%`;
+                resultDiv.innerHTML = `âœ… Legit Transaction <br> Probability: ${(result.Probability * 100).toFixed(2)}%`;
             }
 
         } catch (error) {
             resultDiv.className = "fraud";
-            resultDiv.innerHTML = "❌ Error connecting to server. Please try again.";
+            resultDiv.innerHTML = "âŒ Error connecting to server. Please try again.";
         }
     });
 </script>
