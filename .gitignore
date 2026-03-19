@@ -1,2 +1,8 @@
-backend/creditcard.csv
-
+.env
+.env.txt
+*.env
+__pycache__/
+*.pyc
+*.pkl
+venv/
+.venv/
